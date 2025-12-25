@@ -1,4 +1,4 @@
-# Nimap Django project - APIS test
+# Django REST APIs for Client & Project Management 
 
 A Django REST Framework project implementing the company’s machine test:
 
